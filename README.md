@@ -48,7 +48,7 @@ The results suggest that the selected metals and modelling methods did not provi
 ## Example Output
 1.Figures for the distribution of the data categorised by age class and sex
 
-<img width="235.5" height="193" alt="image" src="https://github.com/user-attachments/assets/b919b482-ffd0-4f2d-90b0-74ed7c564c1f" /> <img width="234.5" height="191.5" alt="image" src="https://github.com/user-attachments/assets/18cdec57-6e1b-436b-9c4b-dbbdc28c8c39" />
+<img width="245.5" height="500" alt="image" src="https://github.com/user-attachments/assets/b919b482-ffd0-4f2d-90b0-74ed7c564c1f" /> <img width="234.5" height="191.5" alt="image" src="https://github.com/user-attachments/assets/18cdec57-6e1b-436b-9c4b-dbbdc28c8c39" />
 
 2. The output table of the Kruskal-Wallis test in all metals
 
