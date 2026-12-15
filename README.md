@@ -1,4 +1,4 @@
-# Analysis of liver metal concentration in otters and its surrounding environment
+# Investigating biotic factors associated with metal concentration in the Eurasian otter and predictors of surrounding soil pH
 SWBioDTP-Year 1 taught module-Data science and machine learning
 ## Project description
 Industrial development benefits humans. However, it has also increased contamination in freshwater systems by releasing toxic industrial contaminants, including heavy metals and metalloids, into water and the surrounding environment, hence affecting freshwater organisms.
@@ -32,5 +32,36 @@ The aim of this project is to examine the biotic factors (e.g. Age and sex) affe
 pip install statsmodels
 ```
 
+## How to run the code
+1. Download the project repository
+2. Unzip and extract .ipynb file
+3. Ensure python in downloaded in the environment
+4. Install the required packages and modules (see Section 2).
+5. Open the project folder in your preferred Python environment
+6. Run the Python script or execute the notebook cells in order.
+
+
+
 ## Results
 The results suggest that the selected metals and modelling methods did not provide useful predictive improvement in this dataset. More factors could be included in the model or increasing sample size would be beneficial for future analysis.
+
+## Example Output
+1.Figures for the distribution of the data categorised by age class and sex
+
+<img width="235.5" height="193" alt="image" src="https://github.com/user-attachments/assets/b919b482-ffd0-4f2d-90b0-74ed7c564c1f" /> <img width="234.5" height="191.5" alt="image" src="https://github.com/user-attachments/assets/18cdec57-6e1b-436b-9c4b-dbbdc28c8c39" />
+
+2. The output table of the Kruskal-Wallis test in all metals
+
+<img width="557" height="86" alt="image" src="https://github.com/user-attachments/assets/cddfc971-d791-4970-9b57-348859e065da" />
+
+
+3. The first three rows of the output table of the Mann-Whitney U test in all metals
+
+<img width="694" height="87" alt="image" src="https://github.com/user-attachments/assets/cffa1007-e3f9-40d6-8ade-ec268996f446" />
+
+4. The decision tree model predicting soil pH using liver concentrations of 12 metals
+
+<img width="885" height="508" alt="image" src="https://github.com/user-attachments/assets/5ce8e5be-7650-43f8-9a12-47f350cd4013" />
+
+
+
