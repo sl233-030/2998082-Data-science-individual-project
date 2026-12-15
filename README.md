@@ -1,7 +1,7 @@
 # Analysis of liver metal concentration in otters and its surrounding environment
 SWBioDTP-Year 1 taught module-Data science and machine learning
 ## Project description
-Industrial development benefits humans. However, it has also increased contamination in freshwater systems by releasing toxic industrial contaminants, including heavy metals and metalloids, into water and the surrounding environment.
+Industrial development benefits humans. However, it has also increased contamination in freshwater systems by releasing toxic industrial contaminants, including heavy metals and metalloids, into water and the surrounding environment, hence affecting freshwater organisms.
 
 The aim of this project is to examine the biotic factors (e.g. Age and sex) affecting metal concentration in otters and investigate whether metal concentrations in otter tissues can indicate environmental problems or provide insights into the conditions of the surrounding environment (soil pH was chosen in this project) where the otters were found dead.
 
